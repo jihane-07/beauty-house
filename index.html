@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Luxe Essence | Premium Oils</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Jost:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Swiper CSS -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- New Header -->
+    <header class="site-header">
+        <div class="header-top">
+            <div class="container">
+                <a href="index.html" class="logo"><i class="fas fa-spa"></i> Beauty House</a>
+                <div class="header-search">
+                    <input type="text" placeholder="Search Products...">
+                    <button><i class="fas fa-search"></i></button>
+                </div>
+                <div class="header-actions">
+                    <a href="cart.html" class="cart-icon-wrap">
+                        <i class="fas fa-shopping-bag"></i>
+                        <span class="cart-count">0</span>
+                    </a>
+                    <a href="login.html"><i class="far fa-user"></i> Sign In / Register</a>
+                </div>
+            </div>
+        </div>
+        <div class="header-bottom">
+            <div class="container">
+                <ul class="main-nav">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="shop.html">Shop All</a></li>
+                    <li><a href="shop.html?category=Huiles visage">Huiles visage</a></li>
+                    <li><a href="shop.html?category=Huiles cheveux">Huiles cheveux</a></li>
+                    <li><a href="shop.html?category=Huiles essentielles">Essential Oils</a></li>
+                    <li><a href="shop.html?category=Huiles bio">Organic Oils</a></li>
+                    <li><a href="shop.html?category=Huiles argan">Argan Oils</a></li>
+                    <li><a href="shop.html?category=coffer">Gift Sets</a></li>
+                </ul>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Slider -->
+    <header id="home" class="hero-section">
+      <div class="video-hero">
+        <video autoplay muted loop playsinline class="hero-video">
+          <source
+            src="https://cdn.shopify.com/videos/c/o/v/28d589c804df4a6e8b46f8343019e432.mp4"
+            type="video/mp4"
+          />
+          Your browser does not support the video tag.
+        </video>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <h3 class="animate-text">Natural & Organic</h3>
+          <h1 class="animate-text delay-1">Hair & Body Care</h1>
+          <p class="animate-text delay-2">
+            Discover the essence of pure beauty with our premium collection.
+          </p>
+          <div class="hero-buttons animate-text delay-3">
+            <a href="#collection" class="btn btn-primary">Shop Now</a>
+            <a href="#about" class="btn btn-outline-white">View Lookbook</a>
+          </div>
+        </div>
+
+        <!-- Scroll Indicator -->
+        <div class="scroll-indicator">
+          <span></span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Promo Banners Section -->
+    <section class="promo-section">
+        <div class="container">
+            <div class="promo-grid">
+                <div class="promo-card">
+                    <div class="promo-image">
+                        <img src="https://glowing-theme.myshopify.com/cdn/shop/files/banner-01.jpg?v=1736504079" alt="New Collection">
+                    </div>
+                    <div class="promo-content">
+                        <h4>New Collection</h4>
+                        <h2>Intensive Glow C+ Serum</h2>
+                        <a href="shop.html" class="btn btn-outline-dark">Explore More</a>
+                    </div>
+                </div>
+                <div class="promo-card">
+                    <div class="promo-image">
+                        <img src="https://glowing-theme.myshopify.com/cdn/shop/files/banner-02.jpg?v=1736504079" alt="Sale">
+                    </div>
+                    <div class="promo-content overlay-content">
+                        <h4>25% off Everything</h4>
+                        <h2>Makeup with extended range</h2>
+                        <a href="shop.html" class="btn btn-white">Shop Sale</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Flash Sale Section (Blur Friday) -->
+    <section class="flash-sale-section">
+        <div class="flash-banner" style="background-image: url('https://beautymarket.ma/cdn/shop/files/BLURFRIDAY.jpg?v=1762973946&width=320'); background-attachment: scroll;"> 
+           <div class="container" style="height: 100%; display: flex; align-items: center;">
+                <div class="flash-content animate-pulse">
+                   <h5>Limited Time Offer</h5>
+                   <h1>Blue Friday Sale</h1>
+                   <p>Up to 50% Off Selected Items</p>
+                   <a href="shop.html" class="btn btn-primary">Shop Now</a>
+               </div>
+           </div>
+        </div>
+    </section>
+
+    <!-- Section 1: Essential Oils (formerly Makeup) -->
+    <section class="category-section">
+        <div class="container">
+            <h2 class="section-title">Essential Oils <a href="shop.html" class="view-all-link">View All <i class="fas fa-arrow-right"></i></a></h2>
+            <div class="section-layout">
+                <!-- Banner -->
+                <div class="category-banner">
+                    <img src="https://beautymarket.ma/cdn/shop/files/l_oreal_pro_bannne.jpg?v=1765278967&width=750" alt="Essential Oils">
+                    <div class="category-banner-content">
+                        <h3>Pure Essence</h3>
+                        <a href="shop.html" class="btn btn-sm btn-outline-dark">Explore</a>
+                    </div>
+                </div>
+                <!-- Grid -->
+                <div class="products-grid" id="grid-essential-oils">
+                    <!-- JS will populates limited items -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 2: Face Care (formerly Skincare) -->
+    <section class="category-section" style="background-color: white;">
+        <div class="container">
+            <h2 class="section-title">Face Care <a href="shop.html" class="view-all-link">View All <i class="fas fa-arrow-right"></i></a></h2>
+            <div class="section-layout">
+                <!-- Banner -->
+                <div class="category-banner">
+                    <img src="https://glowing-theme.myshopify.com/cdn/shop/files/banner-21.jpg?v=1736504096" alt="Face Care">
+                    <div class="category-banner-content">
+                        <h3>Natural Glow</h3>
+                        <a href="shop.html" class="btn btn-sm btn-outline-dark">Shop Now</a>
+                    </div>
+                </div>
+                <!-- Grid -->
+                <div class="products-grid" id="grid-face-care">
+                    <!-- JS will populates limited items -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: Hair Care -->
+    <section class="category-section">
+        <div class="container">
+            <h2 class="section-title">Hair Care <a href="shop.html" class="view-all-link">View All <i class="fas fa-arrow-right"></i></a></h2>
+            <div class="section-layout">
+                <!-- Banner -->
+                <div class="category-banner">
+                    <img src="https://glowing-theme.myshopify.com/cdn/shop/files/banner-01.jpg?v=1736504079" alt="Hair Care">
+                    <div class="category-banner-content">
+                         <h3>Silk & Shine</h3>
+                        <a href="shop.html" class="btn btn-sm btn-outline-dark">Discover</a>
+                    </div>
+                </div>
+                <!-- Grid -->
+                <div class="products-grid" id="grid-hair-care">
+                    <!-- JS will populates limited items -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Features Bar -->
+    <section class="features-bar">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-item">
+                    <div class="feature-icon"><i class="fas fa-box"></i></div>
+                    <div class="feature-text">
+                        <h4>High Quality Selection</h4>
+                        <p>Total product quality control for peace of mind</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                     <div class="feature-icon"><i class="fas fa-search-dollar"></i></div>
+                    <div class="feature-text">
+                        <h4>Affordable Prices</h4>
+                        <p>Factory direct prices for maximum savings</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                     <div class="feature-icon"><i class="fas fa-shipping-fast"></i></div>
+                    <div class="feature-text">
+                        <h4>Express Shipping</h4>
+                        <p>Fast, reliable delivery from global warehouse</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                     <div class="feature-icon"><i class="fas fa-shield-alt"></i></div>
+                    <div class="feature-text">
+                        <h4>Worry Free</h4>
+                        <p>Instant access to professional support</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- New Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>Information</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Top Searches</a></li>
+                         <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms and Conditions</a></li>
+                         <li><a href="#">Testimonials</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Customer Care</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">My Account</a></li>
+                        <li><a href="#">Track Order</a></li>
+                        <li><a href="#">Shop</a></li>
+                        <li><a href="#">Wishlist</a></li>
+                        <li><a href="#">Returns/Exchange</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Other Business</h4>
+                     <ul class="footer-links">
+                        <li><a href="#">Partnership Programs</a></li>
+                        <li><a href="#">Associate Program</a></li>
+                        <li><a href="#">Wholesale</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Newsletter</h4>
+                    <p>Subscribe to our newsletter to get updates.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Enter your email">
+                        <button type="submit"><i class="fas fa-arrow-right"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                 <p>&copy; 2025 Beauty House. All rights reserved.</p>
+                 <div class="footer-payment">
+                     <img src="https://via.placeholder.com/200x30?text=Payment+Methods" alt="Payments">
+                 </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="cart.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

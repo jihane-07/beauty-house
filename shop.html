@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boutique | Luxe Essence</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="inner-page">
+
+    <!-- New Header -->
+    <header class="site-header header-solid">
+        <div class="header-top">
+            <div class="container">
+                <a href="index.html" class="logo"><i class="fas fa-spa"></i> Beauty House</a>
+                <div class="header-search">
+                    <input type="text" placeholder="Search Products...">
+                    <button><i class="fas fa-search"></i></button>
+                </div>
+                <div class="header-actions">
+                    <a href="cart.html" class="cart-icon-wrap">
+                        <i class="fas fa-shopping-bag"></i>
+                        <span class="cart-count">0</span>
+                    </a>
+                    <a href="login.html"><i class="far fa-user"></i> Sign In / Register</a>
+                </div>
+            </div>
+        </div>
+        <div class="header-bottom">
+            <div class="container">
+                <ul class="main-nav">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="shop.html">Shop All</a></li>
+                    <li><a href="shop.html?category=Huiles visage">Face Care</a></li>
+                    <li><a href="shop.html?category=Huiles cheveux">Hair Care</a></li>
+                    <li><a href="shop.html?category=Huiles essentielles">Essential Oils</a></li>
+                    <li><a href="shop.html?category=Huiles bio">Organic Oils</a></li>
+                    <li><a href="shop.html?category=Huiles argan">Argan Oils</a></li>
+                    <li><a href="shop.html?category=coffer">Gift Sets</a></li>
+                </ul>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="shop-layout">
+            <!-- Sidebar -->
+            <div class="sidebar-overlay" id="sidebar-overlay"></div>
+            <aside class="shop-sidebar" id="shop-sidebar">
+                <div class="sidebar-header-mobile">
+                    <h3>Filters</h3>
+                    <button id="close-sidebar-btn"><i class="fas fa-times"></i></button>
+                </div>
+
+                <!-- Search -->
+                <div class="sidebar-block">
+                    <h3 class="sidebar-title"><i class="fas fa-search"></i> Search Products</h3>
+                    <div class="sidebar-search">
+                        <i class="fas fa-search"></i>
+                        <input type="text" placeholder="Search...">
+                    </div>
+                </div>
+
+                <!-- Categories -->
+                <div class="sidebar-block">
+                    <h3 class="sidebar-title"><i class="fas fa-list"></i> Category</h3>
+                    <ul class="filter-list">
+                        <li>
+                            <div class="shop-filter-radio active" data-filter="all">
+                                <span class="radio-circle"></span>
+                                <span>All Categories</span>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="shop-filter-radio" data-filter="Huiles essentielles">
+                                <span class="radio-circle"></span>
+                                <span>Essential Oils</span>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="shop-filter-radio" data-filter="Huiles bio">
+                                <span class="radio-circle"></span>
+                                <span>Organic Oils</span>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="shop-filter-radio" data-filter="Huiles argan">
+                                <span class="radio-circle"></span>
+                                <span>Argan Oils</span>
+                            </div>
+                        </li>
+                         <li>
+                            <div class="shop-filter-radio" data-filter="Huiles visage">
+                                <span class="radio-circle"></span>
+                                <span>Face Care</span>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="shop-filter-radio" data-filter="Huiles cheveux">
+                                <span class="radio-circle"></span>
+                                <span>Hair Care</span>
+                            </div>
+                        </li>
+                         <li>
+                            <div class="shop-filter-radio" data-filter="coffer">
+                                <span class="radio-circle"></span>
+                                <span>Gift Sets</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Price Range -->
+                <div class="sidebar-block">
+                    <h3 class="sidebar-title"><i class="fas fa-tag"></i> Price Range</h3>
+                    <div class="price-inputs">
+                        <input type="number" class="price-input" placeholder="Min">
+                        <span>-</span>
+                        <input type="number" class="price-input" placeholder="Max">
+                    </div>
+                </div>
+            </aside>
+
+            <!-- Main Content -->
+            <main class="shop-main">
+                <!-- Toolbar -->
+                <div class="shop-toolbar">
+                    <button id="filter-toggle-btn" class="filter-toggle-btn">
+                        <i class="fas fa-filter"></i> Filter
+                    </button>
+                    <div class="sort-wrapper">
+                        <select class="shop-sort">
+                            <option value="popular">Most Popular</option>
+                            <option value="newest">Newest</option>
+                            <option value="price-asc">Price: Low to High</option>
+                            <option value="price-desc">Price: High to Low</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Product Grid -->
+                <div class="products-grid shop-grid-cols" id="shop-grid">
+                    <!-- Products injected via JS -->
+                </div>
+
+                <!-- Pagination -->
+                <div class="pagination">
+                    <a href="#" class="page-link"><i class="fas fa-chevron-left"></i></a>
+                    <span class="page-link active">1</span>
+                    <a href="#" class="page-link">2</a>
+                    <a href="#" class="page-link">3</a>
+                    <a href="#" class="page-link"><i class="fas fa-chevron-right"></i></a>
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <!-- Features Bar -->
+    <section class="features-bar">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-item">
+                    <div class="feature-icon"><i class="fas fa-box"></i></div>
+                    <div class="feature-text">
+                        <h4>High Quality Selection</h4>
+                        <p>Total product quality control for peace of mind</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                     <div class="feature-icon"><i class="fas fa-search-dollar"></i></div>
+                    <div class="feature-text">
+                        <h4>Affordable Prices</h4>
+                        <p>Factory direct prices for maximum savings</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                     <div class="feature-icon"><i class="fas fa-shipping-fast"></i></div>
+                    <div class="feature-text">
+                        <h4>Express Shipping</h4>
+                        <p>Fast, reliable delivery from global warehouse</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                     <div class="feature-icon"><i class="fas fa-shield-alt"></i></div>
+                    <div class="feature-text">
+                        <h4>Worry Free</h4>
+                        <p>Instant access to professional support</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- New Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>Information</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Top Searches</a></li>
+                         <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms and Conditions</a></li>
+                         <li><a href="#">Testimonials</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Customer Care</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">My Account</a></li>
+                        <li><a href="#">Track Order</a></li>
+                        <li><a href="#">Shop</a></li>
+                        <li><a href="#">Wishlist</a></li>
+                        <li><a href="#">Returns/Exchange</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Other Business</h4>
+                     <ul class="footer-links">
+                        <li><a href="#">Partnership Programs</a></li>
+                        <li><a href="#">Associate Program</a></li>
+                        <li><a href="#">Wholesale</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Newsletter</h4>
+                    <p>Subscribe to our newsletter to get updates.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Enter your email">
+                        <button type="submit"><i class="fas fa-arrow-right"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                 <p>&copy; 2025 Beauty House. All rights reserved.</p>
+                 <div class="footer-payment">
+                     <img src="https://via.placeholder.com/200x30?text=Payment+Methods" alt="Payments">
+                 </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="cart.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const grid = document.getElementById('shop-grid');
+            const filters = document.querySelectorAll('.shop-filter');
+            const resultCount = document.querySelector('.result-count');
+            let allProducts = [];
+
+            fetch('products.json')
+                .then(res => res.json())
+                .then(data => {
+                    allProducts = data;
+                    renderShop(allProducts);
+                });
+
+            function renderShop(products) {
+                grid.innerHTML = '';
+                // Update result count
+                if(resultCount) resultCount.textContent = `Showing ${products.length} results`;
+
+                products.forEach(p => {
+                    const img = p.image_principale ? p.image_principale : 'https://via.placeholder.com/300';
+                    let promoBadge = p.promo ? `<span class="product-badge">${p.promo}</span>` : '';
+                    
+                    const el = document.createElement('div');
+                    el.className = 'product-card';
+                    el.innerHTML = `
+                        <div class="product-image-container">
+                            ${promoBadge}
+                            <a href="product.html?id=${p.id}">
+                                <img src="${img}" class="product-image" loading="lazy" alt="${p.name}">
+                            </a>
+                            <div class="product-actions">
+                                <button class="action-btn" onclick="Cart.add({id:${p.id}, name:'${p.name.replace(/'/g, "\\'")}', new_price:'${p.new_price}', image_principale:'${img}'})" title="Add to Cart"><i class="fas fa-shopping-bag"></i></button>
+                                <a href="product.html?id=${p.id}" class="action-btn" title="View"><i class="fas fa-eye"></i></a>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <div class="product-category">${p.category}</div>
+                            <h3 class="product-title"><a href="product.html?id=${p.id}">${p.name}</a></h3>
+                            <div class="product-price">
+                                <span class="new-price">${p.new_price}</span>
+                                ${p.old_price ? `<span class="old-price">${p.old_price}</span>` : ''}
+                            </div>
+                        </div>
+                    `;
+                    grid.appendChild(el);
+                });
+            }
+
+            // Filter Logic
+            const filterRadios = document.querySelectorAll('.shop-filter-radio');
+            const searchInput = document.querySelector('.sidebar-search input');
+            const minPriceInput = document.querySelector('.price-input:nth-of-type(1)');
+            const maxPriceInput = document.querySelector('.price-input:nth-of-type(2)');
+            
+            // State
+            let currentCategory = 'all';
+            let searchQuery = '';
+            let minPrice = 0;
+            let maxPrice = Infinity;
+
+            function applyFilters() {
+                const filtered = allProducts.filter(p => {
+                    // Category
+                    const catMatch = currentCategory === 'all' || p.category.includes(currentCategory) || p.category === currentCategory;
+                    
+                    // Search
+                    const searchMatch = p.name.toLowerCase().includes(searchQuery) || p.category.toLowerCase().includes(searchQuery);
+                    
+                    // Price
+                    // Extract number from price string (e.g. "$25.00" -> 25.00)
+                    const priceVal = parseFloat(p.new_price.replace(/[^0-9.]/g, ''));
+                    const priceMatch = priceVal >= minPrice && priceVal <= maxPrice;
+
+                    return catMatch && searchMatch && priceMatch;
+                });
+                renderShop(filtered);
+            }
+
+            // Category Click
+            filterRadios.forEach(f => {
+                f.addEventListener('click', (e) => {
+                    // Prevent default if it was a link (it's a div now but good practice)
+                    // e.preventDefault(); 
+                    filterRadios.forEach(b => b.classList.remove('active'));
+                    f.classList.add('active'); 
+                    
+                    currentCategory = f.dataset.filter;
+                    applyFilters();
+                    
+                    // On mobile, maybe close sidebar after selection? 
+                    // Optional: toggleSidebar(); 
+                });
+            });
+
+            // Search Input
+            if(searchInput) {
+                searchInput.addEventListener('input', (e) => {
+                    searchQuery = e.target.value.toLowerCase();
+                    applyFilters();
+                });
+            }
+
+            // Price Inputs
+            function updatePrice() {
+                minPrice = parseFloat(minPriceInput.value) || 0;
+                maxPrice = parseFloat(maxPriceInput.value) || Infinity;
+                applyFilters();
+            }
+
+            if(minPriceInput) minPriceInput.addEventListener('input', updatePrice);
+            if(maxPriceInput) maxPriceInput.addEventListener('input', updatePrice);
+
+            // --- Mobile Sidebar Toggle Logic ---
+            const filterToggleBtn = document.getElementById('filter-toggle-btn');
+            const sidebar = document.getElementById('shop-sidebar');
+            const overlay = document.getElementById('sidebar-overlay');
+            const closeSidebarBtn = document.getElementById('close-sidebar-btn');
+
+            function toggleSidebar() {
+                sidebar.classList.toggle('active');
+                overlay.classList.toggle('active');
+                document.body.style.overflow = sidebar.classList.contains('active') ? 'hidden' : '';
+            }
+
+            if(filterToggleBtn) {
+                filterToggleBtn.addEventListener('click', toggleSidebar);
+            }
+
+            if(closeSidebarBtn) {
+                closeSidebarBtn.addEventListener('click', toggleSidebar);
+            }
+
+            if(overlay) {
+                overlay.addEventListener('click', toggleSidebar);
+            }
+
+            // Check URL params for initial category
+            const urlParams = new URLSearchParams(window.location.search);
+            const initialCategory = urlParams.get('category');
+            if(initialCategory) {
+                // Find matching radio and click it
+                const targetRadio = Array.from(filterRadios).find(r => r.dataset.filter === initialCategory);
+                if(targetRadio) {
+                    // Manually trigger update
+                    filterRadios.forEach(b => b.classList.remove('active'));
+                    targetRadio.classList.add('active');
+                    currentCategory = initialCategory;
+                }
+            }
+
+            // Modify the fetch then block to apply initial filters
+            fetch('products.json')
+                .then(res => res.json())
+                .then(data => {
+                    allProducts = data;
+                    if(initialCategory) {
+                         applyFilters();
+                    } else {
+                        renderShop(allProducts);
+                    }
+                });
+        });
+    </script>
+</body>
+</html>
